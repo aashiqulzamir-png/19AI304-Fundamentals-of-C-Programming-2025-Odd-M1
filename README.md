@@ -26,7 +26,21 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer literal : %d (size = %zu bytes)\n", 10, sizeof(10));
+    printf("Float literal   : %f (size = %zu bytes)\n", 3.14, sizeof(3.14));
+    printf("Character literal: %c (size = %zu bytes)\n", 'A', sizeof('A'));
+    printf("String literal  : %s (size = %zu bytes)\n", "Hello C", sizeof("Hello C"));
+    return 0;
+}
 # Output:
+Integer literal : 10 (size = 4 bytes)
+Float literal   : 3.140000 (size = 8 bytes)
+Character literal: A (size = 4 bytes)
+String literal  : Hello C (size = 8 bytes)
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +71,19 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+    printf("Value of PI (macro)  : %.5f\n", PI);
+    printf("Value of DAYS (const): %d\n", DAYS);
+    return 0;
+}
 # Output:
+Value of PI (macro)  : 3.14159
+Value of DAYS (const): 7
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,9 +107,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-# Output:
-# Result: 
+#include <stdio.h>
 
+int main()
+{
+    int a = 25;
+    float b = 3.14f;
+    double c = 3.1415926535;
+    char d = 'A';
+
+    printf("int    : %d\n", a);
+    printf("float  : %f\n", b);
+    printf("double : %lf\n", c);
+    printf("char   : %c\n", d);
+    return 0;
+}
+# Output:
+int    : 25
+float  : 3.140000
+double : 3.141593
+char   : A
+# Result: 
+Thus, the C program to declare and initialize variables of different data types (int, float, double, and char) and display their values using printf() was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
@@ -120,7 +165,53 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Sum        : %d\n", a + b);
+    printf("Difference : %d\n", a - b);
+    printf("Product    : %d\n", a * b);
+    if (b != 0) {
+        printf("Quotient   : %d\n", a / b);
+        printf("Remainder  : %d\n", a % b);
+    } else {
+        printf("Division and remainder not possible (b = 0)\n");
+    }
+
+    printf("\n--- Bitwise Operations ---\n");
+    printf("a & b  : %d\n", a & b);
+    printf("a | b  : %d\n", a | b);
+    printf("a ^ b  : %d\n", a ^ b);
+    printf("a << b : %d\n", a << b);
+    printf("a >> b : %d\n", a >> b);
+    printf("~a     : %d\n", ~a);
+    printf("~b     : %d\n", ~b);
+    return 0;
+}
 # Output:
+Enter two integers: 10 3
+
+--- Arithmetic Operations ---
+Sum        : 13
+Difference : 7
+Product    : 30
+Quotient   : 3
+Remainder  : 1
+
+--- Bitwise Operations ---
+a & b  : 2
+a | b  : 11
+a ^ b  : 9
+a << b : 80
+a >> b : 1
+~a     : -11
+~b     : -4
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +256,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c", &ch);
+
+    (ch >= '0' && ch <= '9') ? printf("Digit\n") :
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z')) ?
+        ((ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
+          ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U') ?
+            printf("Vowel\n") : printf("Consonant\n"))
+    : printf("Special Symbol\n");
+
+    return 0;
+}
 # Output:
+Enter a character: e   →  Vowel
+Enter a character: K   →  Consonant
+Enter a character: 7   →  Digit
+Enter a character: @   →  Special Symbol
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
