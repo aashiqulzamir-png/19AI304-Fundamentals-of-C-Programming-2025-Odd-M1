@@ -26,6 +26,7 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -36,11 +37,14 @@ int main()
     printf("String literal  : %s (size = %zu bytes)\n", "Hello C", sizeof("Hello C"));
     return 0;
 }
+~~~
 # Output:
+~~~
 Integer literal : 10 (size = 4 bytes)
 Float literal   : 3.140000 (size = 8 bytes)
 Character literal: A (size = 4 bytes)
 String literal  : Hello C (size = 8 bytes)
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -71,6 +75,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+~~~
+
 #include <stdio.h>
 #define PI 3.14159
 
@@ -81,9 +87,12 @@ int main()
     printf("Value of DAYS (const): %d\n", DAYS);
     return 0;
 }
+~~~
 # Output:
+~~~
 Value of PI (macro)  : 3.14159
 Value of DAYS (const): 7
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -107,6 +116,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -122,11 +132,14 @@ int main()
     printf("char   : %c\n", d);
     return 0;
 }
+~~~
 # Output:
+~~~
 int    : 25
 float  : 3.140000
 double : 3.141593
 char   : A
+~~~
 # Result: 
 Thus, the C program to declare and initialize variables of different data types (int, float, double, and char) and display their values using printf() was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -165,6 +178,7 @@ Thus, the C program to declare and initialize variables of different data types 
 ### Step 8:   
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -194,7 +208,9 @@ int main()
     printf("~b     : %d\n", ~b);
     return 0;
 }
+~~~
 # Output:
+~~~
 Enter two integers: 10 3
 
 --- Arithmetic Operations ---
@@ -212,6 +228,7 @@ a << b : 80
 a >> b : 1
 ~a     : -11
 ~b     : -4
+~~~ 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -256,6 +273,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+~~~
 #include <stdio.h>
 
 int main()
@@ -273,11 +291,14 @@ int main()
 
     return 0;
 }
+~~~
 # Output:
+~~~
 Enter a character: e   →  Vowel
 Enter a character: K   →  Consonant
 Enter a character: 7   →  Digit
 Enter a character: @   →  Special Symbol
+~~~
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
